@@ -4,4 +4,5 @@ export const API_ENDPOINTS = {
   SIGNUP: '/signup',
   LOGIN: '/login',
   PROFILE: '/profile/view',
+  FEED: '/user/feed'
 }
